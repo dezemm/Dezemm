@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lucas Dezem
+# Lucas Dezem Factore
 
 <strong>Desenvolvimento • Infraestrutura de TI • Redes • Cloud Computing</strong>
 
@@ -15,7 +15,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou **Lucas Dezem**, graduado em **Análise e Desenvolvimento de Sistemas** e **Analista de Sistemas Jr. na TOTVS / Linx**. 
+Sou **Lucas Dezem**, graduado em **Análise e Desenvolvimento de Sistemas** e **Analista de Suporte Jr. na TOTVS / Linx**. 
 
 Meu interesse conecta **desenvolvimento e infraestrutura de TI**: gosto tanto de entender a lógica de uma aplicação quanto de explorar as redes, os servidores e os bancos de dados que sustentam seu funcionamento.
 
