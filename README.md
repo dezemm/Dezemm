@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lucas Dezem Factore
+# Lucas Dezem
 
 <strong>Desenvolvimento • Infraestrutura de TI • Redes • Cloud Computing</strong>
 
