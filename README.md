@@ -15,7 +15,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou **Lucas Dezem**, graduado em **Análise e Desenvolvimento de Sistemas** e **Analista de Suporte Jr. na TOTVS / Linx**. 
+Sou **Lucas**, graduado em **Análise e Desenvolvimento de Sistemas** e **Analista de Suporte Jr. na TOTVS / Linx**. 
 
 Meu interesse conecta **desenvolvimento e infraestrutura de TI**: gosto tanto de entender a lógica de uma aplicação quanto de explorar as redes, os servidores e os bancos de dados que sustentam seu funcionamento.
 
